@@ -1,3 +1,5 @@
 Testing is completed successfully , Please proceed for UAT 
 UAT Change is scheduled , Deploy once change wimdow starts 
-Deployment is completed , Please reveiw and verify the logs 
+Deployment is completed , Please rcleveiw and verify the logs 
+Move to Production Environment 
+Implementation is copleted succesfully
